@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практическая работа "Блоки"</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-image: url('светлый фон.avif');
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .block {
+            background-color: white;
+            border: 2px solid black;
+            padding: 10px;
+            text-align: left;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .row {
+            --bs-gutter-x: 0;
+        }
+    </style>
+</head>
+<body>
+    <font size="6" face="times new roman">
+        <center><b>Задание 1 - Три в ряд</b></center> <br>
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="block" style="background-color: grey">Блок 1</div>
+                </div>
+                <div class="col">
+                    <div class="block" style="background-color: grey">Блок 2</div>
+                </div>
+                <div class="col">
+                    <div class="block" style="background-color: grey">Блок 3</div>
+                </div>
+            </div>
+        </div>
+        <br><br>
+        <center><b>Задание 2 - Большой контейнер</b></center> <br>
+        <div class="container-fluid">
+            <div class="block">
+                <center><h1 class="mb-0">Привет мир!</h1></center>
+            </div>
+        </div>
+        <br><br>
+        <center><b>Задание 3 - Расположение блоков</b></center>
+        <div class="conteiner">
+            <div class="row">
+                <div class="col">
+                    <div class="block" style="background-color: red">Первый</div>
+                </div>
+                <div class="col">    
+                    <div class="block" style="background-color: lightblue">Второй</div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div class="conteiner">
+            <div class="row">
+                <div class="col">
+                    <div class="block" style="background-color: red">Первый</div>
+                </div>
+                <div class="col">
+                    <div class="block" style="background-color: lightblue">Второй</div>
+                </div>
+                <div class="col">
+                    <div class="block" style="background-color: rgb(12, 201, 100)">Третий</div>
+                </div>
+                <div class="col">
+                    <div class="block" style="background-color: green">Четвертый</div>
+                </div>
+                <div class="col">
+                    <div class="block" style="background-color: white">Пятый</div>
+                </div>
+                <div class="col">
+                    <div class="block" style="background-color: gray">Шестой</div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div class="conteiner">
+            <div class="row">
+                <div class="col">
+                    <div class="block" style="background-color: red">Первый</div>
+                </div>
+                <div class="col">
+                    <div class="block" style="background-color: lightblue">Второй</div>
+                </div>
+                <div class="col">
+                    <div class="block" style="background-color: red">Первый</div>
+                </div>
+                <div class="col">
+                    <div class="block" style="background-color: lightblue">Второй</div>
+                </div>
+                <div class="col">
+                    <div class="block" style="background-color: rgb(12, 201, 100)">Третий</div>
+                </div>
+            </div>
+        </div><br>
+        <center><b>Задание 4 - Расположение блоков</b></center><br><br>
+        <div class="container mt-4">
+            <div class="d-flex gap-2 justify-content-center" style="height: 250px; padding: 10px;">
+        <div class="align-self-start p-3 bg-danger">
+            Крутой блок, верно?
+        </div>
+        <div class="align-self-center p-3 bg-warning">
+            Но посмотрите на этот
+        </div>
+        <div class="align-self-end p-3 bg-info">
+            Хотя чего там, этот самый крутой
+        </div>
+    </div><br><br>
+        <center><b>Задание 5 - Отступы между блоками</b></center>
+        <div class="container-fluid">
+            <div class="row g-4">
+                <div class="col-3">
+                    <div class="block" style="background-color: rgb(12, 201, 100);">Блок слева</div>
+                </div>
+                <div class="col-6"></div>
+                <div class="col-3">
+                    <div class="block" style="background-color: rgb(157, 5, 239);">Блок с отступом справа</div>
+                </div>
+            </div>
+        </div>
+    </font>
+</body>
+</html>
